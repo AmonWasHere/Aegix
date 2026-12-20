@@ -1,0 +1,28 @@
+{"tool":[
+    {
+        "name":"hello",
+        "description":"Says Hello to the user",
+        "parameters":"none"
+    },
+
+    {
+        "name":"get_time",
+        "description":"Says the current time to the user",
+        "parameters":"none"
+    },
+
+    {
+        "name":"get_date",
+        "description":"Says the Current Date to the user",
+        "parameters":"none"
+    },
+
+    {
+        "name":"explain",
+        "description":"Explains the topic to the user",
+        "parameters":{
+            "topic":"string(required)"
+        }
+    }
+]
+}

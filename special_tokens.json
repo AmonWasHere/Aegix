@@ -1,0 +1,8 @@
+{
+    "padding_token":"<|pad|>",
+    "<bos_token>":"<|bos|>",
+    "<eos_token>":"<|eos|>",
+
+    "<user_tokens>":["<|user|>","<|assistant|>","<|system|>","<|end|>"],
+    "<tool_tokens>":["<tool_call>","</tool_call>","<tool_response>","</tool_response>"]
+}
